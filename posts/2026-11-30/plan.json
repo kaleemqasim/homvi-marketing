@@ -1,0 +1,33 @@
+{
+  "week_of": "2026-11-30",
+  "slots": [
+    {
+      "date": "2026-11-30",
+      "theme": "Home tip: before you travel for the holidays",
+      "image": "HolidayTravel.png",
+      "caption": "Leaving home for the holidays? Your house keeps running while you're gone, and nobody is there to notice when something stops.\n\nA pipe that freezes or a furnace that quits on day two of a long trip turns into a much bigger job by the time you get back.\n\nA quick homeowner checklist before you travel:\n\n1. Keep the heat on. Turn it down if you like, but never off in freezing weather.\n2. Open the cabinet doors under sinks on outside walls so warm air reaches the pipes.\n3. Know where your main water shutoff is, and consider closing it for a longer trip.\n4. Swap the HVAC filter if it's due, so the system isn't straining while you're away.\n5. Ask a neighbor to check in, and leave them a way to reach you.\n\nBefore you lock up, it helps to know what's already overdue. In Homvi, the dashboard shows overdue, due-soon and healthy assets at a glance, so the filter or the service call gets handled before the trip instead of after it.\n\nHomvi is a home maintenance app coming soon to Google Play.\n\nWhat's on your pre-trip list?\n\n#HomeMaintenance #Homeowners #HomeImprovement #SmartHome",
+      "posted": false
+    },
+    {
+      "date": "2026-12-02",
+      "theme": "Feature spotlight: AI assistant, plan next quarter's maintenance budget",
+      "image": "PlanNextQuarter.png",
+      "caption": "The new year is a month away. Most home maintenance budgets get planned the same way: they don't.\n\nThen January brings a furnace repair, February a generator that needs parts, and every bill feels like a surprise.\n\nHomvi's AI assistant is built for the planning conversation. Ask what your home is likely to need next quarter, and it answers from the assets you actually track: the HVAC service that's due soon, the water purifier filter that's overdue, the generator check before the next storm. It gives you a budget estimate for the quarter, so the bigger items are expected instead of sudden.\n\nYou can keep going from there. Ask which jobs can wait until spring, or what a winter HVAC maintenance visit usually covers, and get plain answers without digging through forums.\n\nA plan built from your own house beats a guess built from a blog post.\n\nHomvi is a home maintenance app coming soon to Google Play. Follow the page to get launch news.\n\nDo you plan home maintenance costs ahead, or deal with them as they come?\n\n#HomeMaintenance #Homeowners #PersonalFinance #AIApps",
+      "posted": false
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "Problem \u2192 solution: home history, how old is the AC?",
+      "image": "HomeHistory.png",
+      "caption": "How old is your AC? What about the water heater?\n\nIf you ever sell your home, a buyer or inspector will ask. Most of us answer with a guess.\n\nThe details exist somewhere: an invoice buried in an email thread, a warranty card in a kitchen drawer, a model number on a label behind the unit. Pulling it all together years later takes an afternoon, if it works at all.\n\nThe fix is keeping the history as you go, not reconstructing it later.\n\nIn Homvi, every appliance and system is an asset. Snap the nameplate and Homvi AI fills in the brand, model and specs. Receipts, invoices and warranties live in the Document Vault, linked to the asset they belong to, with an alert before a warranty expires. And each asset's service schedule shows what's due next.\n\nWhether you sell next year or never, you'll know what you have and what it needs.\n\nHomvi is a home maintenance app and appliance warranty tracker, coming soon to Google Play. Follow the page to get launch news.\n\nCould you name the install year of your HVAC system right now?\n\n#HomeMaintenance #Homeowners #PropTech #HomeImprovement",
+      "posted": false
+    },
+    {
+      "date": "2026-12-05",
+      "theme": "Founder note: building for the messy cases",
+      "image": "MessyCases.png",
+      "caption": "Demo photos are always perfect. Real nameplates aren't.\n\nA lot of the work on Homvi right now isn't new features. It's the messy cases: a label faded after years in a garage, a nameplate photographed at an angle by flashlight, a receipt that's been folded in a wallet, an appliance so old its model number barely turns up anywhere.\n\nThose are the homes Homvi is for. If the AI appliance scan only works on a brand-new unit in good light, it fails the people who need it most.\n\nSo the goal I keep coming back to is simple: when Homvi AI isn't confident about what it read, it should say so and make the fix easy, not guess and quietly fill your records with wrong data. A wrong model number is worse than a blank one.\n\nIt's slower than adding features. I think it's what makes an app trustworthy enough to keep using.\n\nHomvi is coming soon to Google Play. Follow the page to see it come together.\n\nBuilders, what messy case did your product have to learn to handle?\n\n#HomeMaintenance #BuildInPublic #StartupJourney #AIApps",
+      "posted": false
+    }
+  ]
+}
