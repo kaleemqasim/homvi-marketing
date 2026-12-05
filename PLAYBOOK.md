@@ -8,7 +8,7 @@ Homvi is an AI-powered home maintenance app for Android, **live on Google Play s
 
 Every post now says Homvi is available on Google Play and ends its call to action with the Play Store link on its own line, e.g. "Get Homvi on Google Play: <link>". Never say "coming soon" or "follow for launch news" again. Don't invent download counts, ratings or reviews.
 
-Week of 2026-12-07: make Monday's post the launch announcement, written as Kaleem in first person, honest and without hype — what Homvi does, who it's for, the link, and a request for feedback. Then return to the normal content mix.
+The launch announcement went out on 2026-12-05, recorded under `extra_posts` in posts/2026-11-30/plan.json. Don't repeat it. In the first weeks after launch, it's good to fit in post-launch angles: what early users can try first, what you're improving from feedback, a feature walkthrough for new installs.
 
 Features, all shown in the original designs:
 - **Dashboard:** a Home Health Score, plus counts of overdue, due-soon and healthy assets, and upcoming tasks.
@@ -39,9 +39,10 @@ Seasonality matters. Fall means HVAC servicing before winter, gutters and the fu
 
 - **Hook:** the first two lines must earn the "see more" click, using a surprising truth, a relatable pain, or a crisp claim. Never open with "Excited to announce".
 - **Length:** 600 to 1,300 characters. Use short paragraphs with blank lines between them.
-- **Keywords:** work natural search phrases into the body, such as home maintenance app, appliance warranty tracker, HVAC maintenance and homeowner checklist.
+- **Keywords:** LinkedIn search and Google index post text, so every post works in 2 to 4 natural search phrases, never stuffed. Rotate through: home maintenance app, home maintenance checklist, homeowner checklist, appliance warranty tracker, HVAC maintenance, AC filter reminder, home inventory app, appliance maintenance reminders, preventive home maintenance, seasonal home maintenance, home repair budget, Android app. Put the main phrase of the week's topic in the first three lines when it reads naturally.
+- **Call to action:** every post ends with the Play Store link on its own line, plus either a direct ask to download/try it or an engagement question. A question drives comments; the link drives installs, so use both where it fits.
 - **Ending:** end with a question or a soft call to action such as "Get Homvi on Google Play:" followed by the Play Store link, or a question plus the link.
-- **Hashtags:** exactly 3 to 5, on the last line. Always include #HomeMaintenance, then pick from #Homeowners #PropTech #SmartHome #AIApps #HomeImprovement #BuildInPublic #StartupJourney #MobileApp #PersonalFinance #ArtificialIntelligence.
+- **Hashtags:** exactly 3 to 5, on the last line — more than 5 hurts reach on LinkedIn. Always include #HomeMaintenance. Pick the rest to match the post: audience tags #Homeowners #HomeOwnership #FirstTimeHomeBuyer #HomeImprovement #HomeTips; product tags #AndroidApp #GooglePlay #MobileApp #AIApps #SmartHome #PropTech #ArtificialIntelligence; topic tags #HVAC #PersonalFinance #DIY; founder posts #BuildInPublic #StartupJourney #IndieHacker. Mix one broad tag with one or two niche ones, and vary them week to week.
 - **Emoji:** at most 1 per post.
 - **Parentheses:** don't use them. LinkedIn's API treats ( ) as reserved characters, so use commas or dashes instead.
 - **Facts:** never invent statistics, user numbers, testimonials, prices or a launch date. Don't claim savings figures. Don't mention competitors.
