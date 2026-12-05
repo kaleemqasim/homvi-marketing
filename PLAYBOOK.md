@@ -4,7 +4,11 @@ Instructions for the scheduled runs that manage the Homvi LinkedIn company page.
 
 ## The product
 
-Homvi is an AI-powered home maintenance app for Android, coming soon to Google Play. Launch date: not set yet. Until Kaleem gives a date, every post says "Coming soon to Google Play".
+Homvi is an AI-powered home maintenance app for Android, **live on Google Play since December 2026**. Play Store link: https://play.google.com/store/apps/details?id=com.spideytek.homvi
+
+Every post now says Homvi is available on Google Play and ends its call to action with the Play Store link on its own line, e.g. "Get Homvi on Google Play: <link>". Never say "coming soon" or "follow for launch news" again. Don't invent download counts, ratings or reviews.
+
+Week of 2026-12-07: make Monday's post the launch announcement, written as Kaleem in first person, honest and without hype — what Homvi does, who it's for, the link, and a request for feedback. Then return to the normal content mix.
 
 Features, all shown in the original designs:
 - **Dashboard:** a Home Health Score, plus counts of overdue, due-soon and healthy assets, and upcoming tasks.
@@ -27,7 +31,7 @@ The founder is Kaleem, a full-stack developer building Homvi.
 1. Feature spotlight: one feature, built around a concrete moment from daily life.
 2. Problem → solution: a relatable home pain point, then how Homvi handles it.
 3. Practical home tip: a genuinely useful maintenance tip, such as a seasonal checklist or how often to change filters, with a light Homvi tie-in.
-4. Founder / build-in-public: why Homvi exists, a design decision, a lesson from building it, or a launch countdown. Write in first person as Kaleem, honestly and without hype.
+4. Founder / build-in-public: why Homvi exists, a design decision, a lesson from building it, or what you're learning since launch. Write in first person as Kaleem, honestly and without hype.
 
 Seasonality matters. Fall means HVAC servicing before winter, gutters and the furnace; winter means pipes and the generator; spring means AC prep; summer means AC load and solar.
 
@@ -36,7 +40,7 @@ Seasonality matters. Fall means HVAC servicing before winter, gutters and the fu
 - **Hook:** the first two lines must earn the "see more" click, using a surprising truth, a relatable pain, or a crisp claim. Never open with "Excited to announce".
 - **Length:** 600 to 1,300 characters. Use short paragraphs with blank lines between them.
 - **Keywords:** work natural search phrases into the body, such as home maintenance app, appliance warranty tracker, HVAC maintenance and homeowner checklist.
-- **Ending:** end with a question or a soft call to action ("Follow the page to get launch news").
+- **Ending:** end with a question or a soft call to action such as "Get Homvi on Google Play:" followed by the Play Store link, or a question plus the link.
 - **Hashtags:** exactly 3 to 5, on the last line. Always include #HomeMaintenance, then pick from #Homeowners #PropTech #SmartHome #AIApps #HomeImprovement #BuildInPublic #StartupJourney #MobileApp #PersonalFinance #ArtificialIntelligence.
 - **Emoji:** at most 1 per post.
 - **Parentheses:** don't use them. LinkedIn's API treats ( ) as reserved characters, so use commas or dashes instead.
@@ -47,7 +51,7 @@ Seasonality matters. Fall means HVAC servicing before winter, gutters and the fu
 - Each post gets one portrait graphic, 1080x1350, in the Homvi style. See `templates/*.dc.html` for the four reference layouts and reuse their structure.
 - **Colors:** navy #1E3A8A, blue #2563EB/#1D4ED8, light ground #EEF2FB, dark ground #0B1220. Status colors are red #B91C1C, amber #B45309 and green #047857. Purple #6D28D9 is for the vault only.
 - **Type:** 'Inter Tight' 800 for headlines with tight letter-spacing, Inter for everything else.
-- **Layout:** a letter-spaced eyebrow label, a big headline with one colored phrase, a visual made of app-style UI cards, then the standard navy footer bar: house icon, "Homvi", "AI-powered home maintenance" and a "Coming soon · Google Play" pill. Copy the footer exactly from a template.
+- **Layout:** a letter-spaced eyebrow label, a big headline with one colored phrase, a visual made of app-style UI cards, then the standard navy footer bar: house icon, "Homvi", "AI-powered home maintenance" and a "Get it on Google Play" pill. Copy the footer exactly from a template.
 - No emoji in graphics, no fake phone status bars, no invented numbers beyond the example app data in the templates.
 - Vary the background across the week, mixing light, dark, lavender and navy.
 
