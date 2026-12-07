@@ -1,0 +1,33 @@
+{
+  "week_of": "2026-12-07",
+  "slots": [
+    {
+      "date": "2026-12-07",
+      "theme": "Feature spotlight: new install? Start with one appliance",
+      "image": "StartHere.png",
+      "caption": "Just installed Homvi? Don't start by entering your whole house.\n\nStart with one appliance, the one you'd least like to fail this winter.\n\nHere's a simple first session with the home maintenance app:\n\n1. Scan one nameplate. Point your camera at the label on the furnace, AC or water heater, and Homvi AI fills in the brand, model and specs.\n2. Check its service schedule. Homvi sets up appliance maintenance reminders for that asset, so the next filter change or service visit already has a date.\n3. Open the dashboard. Your Home Health Score and the overdue, due-soon and healthy counts fill in as you add assets.\n\nThen add the next asset whenever you think of it: the generator in the garage, the water purifier, the car. The picture of your home builds over a few weeks, not in one long afternoon.\n\nHomvi is live on Google Play:\nhttps://play.google.com/store/apps/details?id=com.spideytek.homvi\n\nWhich appliance would you scan first?\n\n#HomeMaintenance #AndroidApp #Homeowners #HomeTips",
+      "posted": false
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "Home tip: before the first big snow",
+      "image": "FirstSnow.png",
+      "caption": "The first big snow is easy to prepare for a week early, and miserable to prepare for the morning it lands.\n\nA short seasonal home maintenance checklist before the forecast turns white:\n\n1. Start the snow blower now. Check the oil, use fresh fuel, and make sure it actually runs.\n2. Find your furnace's outside vents. Many high-efficiency furnaces vent through pipes in a side wall, and a snow drift over them can shut the furnace down. Keep them clear, along with the dryer vent and gas meter.\n3. Put ice melt and a shovel by the door, not in the back of the garage behind the holiday boxes.\n4. Watch the roof edge after the first snow. Large icicles can be a sign of ice dams, which can push meltwater under shingles.\n\nNone of this takes long. It just has to happen before you need it.\n\nIn Homvi, the snow blower can be an asset like any other, with its own pre-season reminder, so next year it shows up as due-soon in November instead of being remembered mid-storm.\n\nGet Homvi on Google Play:\nhttps://play.google.com/store/apps/details?id=com.spideytek.homvi\n\nWhat's always on your before-the-snow list?\n\n#HomeMaintenance #HomeOwnership #HomeTips #DIY",
+      "posted": false
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "Problem → solution: the forgotten water heater",
+      "image": "WaterHeater.png",
+      "caption": "Nobody thinks about the water heater until the shower runs cold on a December morning.\n\nIt works hardest in winter, when the water coming into the house is colder, and it usually lives somewhere out of sight: a closet, the basement, the garage.\n\nManufacturers typically recommend periodic maintenance, like flushing sediment from the tank and testing the pressure relief valve. Your owner's manual says how often for your unit. The real problem is that almost nobody remembers when it was last done, or how old the unit even is.\n\nThat's the gap Homvi is built for. Scan the water heater's nameplate and Homvi AI fills in the brand, model and specs. Its service schedule puts the flush on your dashboard as due-soon, instead of letting it turn into a surprise. The install receipt and warranty live in the Document Vault, linked to the unit, with an alert before the warranty runs out.\n\nPreventive home maintenance is mostly about remembering. Let the app handle that part.\n\nGet Homvi on Google Play:\nhttps://play.google.com/store/apps/details?id=com.spideytek.homvi\n\nDo you know when your water heater was last flushed?\n\n#HomeMaintenance #HomeImprovement #Homeowners #SmartHome",
+      "posted": false
+    },
+    {
+      "date": "2026-12-12",
+      "theme": "Founder note: one week live, what I'm watching",
+      "image": "OneWeekLive.png",
+      "caption": "A week ago Homvi went live on Google Play. Launch felt like a finish line for about a day.\n\nThen it turned into a different job: learning how real homeowners use something I've been heads-down building.\n\nHere's what I'm paying attention to in these first weeks:\n\n→ Where setup feels slow. If adding the first asset takes too long, nothing else matters.\n→ Where the AI appliance scan misreads a nameplate, especially on older units.\n→ Which reminders people act on and which they dismiss. A reminder you tune out is just noise.\n→ What people ask the AI assistant that it can't answer well yet.\n\nI don't have big numbers to share, and I'm not going to pretend otherwise. What I do have is a lot to learn from the people trying it early.\n\nIf you've installed Homvi, the most useful thing you can do is tell me where it got in your way. A comment here or a review on Google Play both reach me.\n\nhttps://play.google.com/store/apps/details?id=com.spideytek.homvi\n\nBuilders, what surprised you most in the first week after you launched?\n\n#HomeMaintenance #BuildInPublic #IndieHacker #StartupJourney",
+      "posted": false
+    }
+  ]
+}
