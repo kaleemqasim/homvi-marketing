@@ -22,7 +22,11 @@
       "theme": "Problem → solution: the forgotten water heater",
       "image": "WaterHeater.png",
       "caption": "Nobody thinks about the water heater until the shower runs cold on a December morning.\n\nIt works hardest in winter, when the water coming into the house is colder, and it usually lives somewhere out of sight: a closet, the basement, the garage.\n\nManufacturers typically recommend periodic maintenance, like flushing sediment from the tank and testing the pressure relief valve. Your owner's manual says how often for your unit. The real problem is that almost nobody remembers when it was last done, or how old the unit even is.\n\nThat's the gap Homvi is built for. Scan the water heater's nameplate and Homvi AI fills in the brand, model and specs. Its service schedule puts the flush on your dashboard as due-soon, instead of letting it turn into a surprise. The install receipt and warranty live in the Document Vault, linked to the unit, with an alert before the warranty runs out.\n\nPreventive home maintenance is mostly about remembering. Let the app handle that part.\n\nGet Homvi on Google Play:\nhttps://play.google.com/store/apps/details?id=com.spideytek.homvi\n\nDo you know when your water heater was last flushed?\n\n#HomeMaintenance #HomeImprovement #Homeowners #SmartHome",
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-10T13:53:14.919000+00:00",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536790133698895872/",
+      "duplicate_url": "https://www.linkedin.com/feed/update/urn:li:share:7536790068037066752/",
+      "note": "First create call returned 'Could not find entity'; page check right after showed no match, so it was retried once. Post-retry check showed two copies: the first call had gone live but hadn't appeared yet. One copy needs manual deletion."
     },
     {
       "date": "2026-12-12",
