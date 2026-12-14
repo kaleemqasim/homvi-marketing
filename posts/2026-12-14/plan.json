@@ -1,0 +1,33 @@
+{
+  "week_of": "2026-12-14",
+  "slots": [
+    {
+      "date": "2026-12-14",
+      "theme": "Home tip: test smoke and CO alarms before the holidays",
+      "image": "SmokeAlarms.png",
+      "caption": "Your smoke alarms have been quiet all year. That's not the same as working.\n\nDecember is when a home leans on them most: the furnace running every day, space heaters, the fireplace, holiday cooking, a house full of guests.\n\nA 10-minute homeowner checklist before the holidays:\n\n1. Press the test button on every smoke and carbon monoxide alarm. Each one should sound loudly.\n2. Check the date on the back. Alarms don't last forever, and the label or manual tells you when yours should be replaced.\n3. Swap the batteries in any alarm that chirps, or that you haven't changed this year.\n4. If you have gas appliances, a fireplace or an attached garage, make sure there's a CO alarm near the bedrooms.\n\nIt's the most important item on any seasonal home maintenance list, and the easiest to forget because nothing seems wrong.\n\nIn Homvi, each alarm can be an asset with its own reminder for the monthly test and the battery swap, so it stops depending on someone remembering.\n\nGet Homvi on Google Play:\nhttps://play.google.com/store/apps/details?id=com.spideytek.homvi\n\nWhen did you last press the test button?\n\n#HomeMaintenance #Homeowners #HomeTips #FirstTimeHomeBuyer",
+      "posted": false
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "Feature spotlight: AI assistant for the 9pm home question",
+      "image": "AssistantNight.png",
+      "caption": "Some home questions only show up at 9pm, when the house is cold and nobody's answering the phone.\n\nIs that furnace noise normal? How often should I change the furnace filter in winter? Should the humidifier run with the heat?\n\nThat's what Homvi's AI assistant is for. It's a chat inside the home maintenance app that answers maintenance questions in plain language, so you can tell whether something is a quick fix, a weekend job, or worth a service call.\n\nIt also sits next to everything else you've set up. Your furnace already has its specs from the nameplate scan and its own service schedule, so once you know what it needs, the reminder is already there.\n\nAnd it can look ahead. Ask about the coming quarter and it gives you a budget estimate for the maintenance that's due, which is useful as the new year starts.\n\nIt doesn't replace a technician when something is genuinely wrong. It helps you know when you need one.\n\nGet Homvi on Google Play:\nhttps://play.google.com/store/apps/details?id=com.spideytek.homvi\n\nWhat's the home question you always end up searching at night?\n\n#HomeMaintenance #AIApps #HVAC #AndroidApp",
+      "posted": false
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "Problem → solution: the humidifier that's been off since March",
+      "image": "Humidifier.png",
+      "caption": "The appliance that only runs in winter is the one you forget every winter.\n\nFor a lot of homes, that's the humidifier. When the heat runs, indoor air dries out, so the humidifier comes back on, whether it's a whole-house unit on the furnace or a portable one in the bedroom.\n\nThe problem is it's been off since March. Nobody remembers when the water panel or wick was last replaced, or when the tank was last cleaned. Manufacturers typically call for a fresh pad or wick on a regular schedule and frequent cleaning of portable tanks. Your manual says how often for your model.\n\nHomvi treats it like any other asset. Scan the nameplate and Homvi AI fills in the brand, model and specs. It gets its own service schedule, so the pad change shows up as due-soon on your dashboard when heating season starts, not in February when the air already feels like a desert. The manual and receipt sit in the Document Vault, linked to the unit.\n\nAppliance maintenance reminders matter most for the things you only use part of the year.\n\nGet Homvi on Google Play:\nhttps://play.google.com/store/apps/details?id=com.spideytek.homvi\n\nWhich seasonal appliance do you always forget about?\n\n#HomeMaintenance #HomeImprovement #SmartHome #HomeOwnership",
+      "posted": false
+    },
+    {
+      "date": "2026-12-19",
+      "theme": "Founder note: 2026 in three lessons",
+      "image": "YearLessons.png",
+      "caption": "2026 is the year Homvi went from something I was building to an app anyone can install on Google Play.\n\nBefore the year closes, here are three lessons I'd send back to myself at the start:\n\n1. Get the core model right first. Organizing Homvi around assets instead of a to-do list made almost every later feature simpler. A reminder knows what it's for.\n\n2. Setup is the product. A home maintenance app is useless until it's filled in, so it lives or dies in the first few minutes. That's why adding an appliance starts with a photo of its nameplate.\n\n3. Send fewer, better reminders. Too many alerts and people mute them. Healthy, due soon and overdue turned out to be a calmer design than a stack of notifications.\n\nNone of these were obvious at the start. Each came from building something, getting it wrong, and fixing it.\n\nNext year starts with listening to early users and making the everyday parts faster. If you've tried Homvi, tell me what should change first.\n\nhttps://play.google.com/store/apps/details?id=com.spideytek.homvi\n\nBuilders, what's the lesson from this year you'd send back to January?\n\n#HomeMaintenance #BuildInPublic #IndieHacker #PropTech",
+      "posted": false
+    }
+  ]
+}
