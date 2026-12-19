@@ -35,7 +35,9 @@
       "theme": "Founder note: 2026 in three lessons",
       "image": "YearLessons.png",
       "caption": "2026 is the year Homvi went from something I was building to an app anyone can install on Google Play.\n\nBefore the year closes, here are three lessons I'd send back to myself at the start:\n\n1. Get the core model right first. Organizing Homvi around assets instead of a to-do list made almost every later feature simpler. A reminder knows what it's for.\n\n2. Setup is the product. A home maintenance app is useless until it's filled in, so it lives or dies in the first few minutes. That's why adding an appliance starts with a photo of its nameplate.\n\n3. Send fewer, better reminders. Too many alerts and people mute them. Healthy, due soon and overdue turned out to be a calmer design than a stack of notifications.\n\nNone of these were obvious at the start. Each came from building something, getting it wrong, and fixing it.\n\nNext year starts with listening to early users and making the everyday parts faster. If you've tried Homvi, tell me what should change first.\n\nhttps://play.google.com/store/apps/details?id=com.spideytek.homvi\n\nBuilders, what's the lesson from this year you'd send back to January?\n\n#HomeMaintenance #BuildInPublic #IndieHacker #PropTech",
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-19T13:53:09.286000+00:00",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7540051598979399681/"
     }
   ]
 }
